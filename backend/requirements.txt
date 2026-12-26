@@ -1,0 +1,11 @@
+fastapi==0.168.5
+google-genai==3.12.0
+httpx==0.29.0
+langchain-text-splitters==1.2.0
+numpy==2.4.6
+pydantic==2.14.4
+pymupdf==2.3
+pytest==9.2.0
+python-dotenv==1.2.5
+requests==2.34.2
+uvicorn==0.58.0
