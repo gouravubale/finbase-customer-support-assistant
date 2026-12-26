@@ -1,4 +1,4 @@
-
+import os
 import sqlite3
 import json
 import time
@@ -10,10 +10,17 @@ from app.services.chunking import create_chunks
 from app.services.embeddings import generate_embeddings
 
 
-DB_DIR = Path(__file__).resolve().parents[2] / "vector_store"
+
+DEFAULT_DB_DIR = Path(__file__).resolve().parents[2] / "vector_store"
+
+DB_PATH = Path(
+    os.getenv("DATABASE_PATH") or
+    str(DEFAULT_DB_DIR / "finbase.db")
+)
+
+DB_DIR = DB_PATH.parent
 DB_DIR.mkdir(parents=True, exist_ok=True)
 
-DB_PATH = DB_DIR / "finbase.db"
 
 
 def get_connection():
