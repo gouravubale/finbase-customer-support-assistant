@@ -56,31 +56,23 @@ with source references and page numbers.
 
 ## System Architecture
 
-Customer Question
-        |
-        v
-React Frontend
-        |
-        v
-FastAPI REST API
-        |
-        v
-Gemini Query Embedding
-        |
-        v
-SQLite Vector Database
-        |
-        v
-Cosine Similarity Search
-        |
-        v
-Top 4 Relevant Document Chunks
-        |
-        v
-Gemini Answer Generation
-        |
-        v
-Answer with PDF Source Citations
+```mermaid
+flowchart TD
+    A[Six FinBase PDF Documents] --> B[PDF Extraction]
+    B --> C[Text Preprocessing]
+    C --> D[Text Chunking]
+    D --> E[Gemini Embeddings]
+    E --> F[(SQLite Vector Database)]
+    G[Customer Question] --> H[React Frontend]
+    H --> I[FastAPI Backend]
+    I --> J[Query Embedding]
+    J --> K[Cosine Similarity Search]
+    F --> K
+    K --> L[Top 4 Relevant Chunks]
+    L --> M[Gemini LLM]
+    M --> N[Answer with Source Citations]
+    N --> H
+```
 
 ## Knowledge Base
 
@@ -263,18 +255,34 @@ without disabling Windows security.
 
 - Requires internet access for Gemini API requests.
 - API usage is subject to provider quotas.
-- SQLite similarity search is intended for
-  relatively small document collections.
+- SQLite similarity search is intended for relatively small document collections.
 - Multi-turn conversational context is not implemented.
 - Generated financial answers require validation.
+- Currently, 980 out of 1,038 document chunks are indexed.
+- Remaining indexing is pending due to Gemini API quotas.
+- Cloud database availability and end-to-end chatbot functionality are pending verification.
+
 
 ## Deployment
 
-Public application URL: Pending
+- Frontend: Netlify
+- Backend: Render
+- Database: SQLite
 
-GitHub repository URL: Pending
+Public Application URL:
+https://finbase-ai-assistant.netlify.app
 
-Demonstration video URL: Pending
+Backend API URL:
+https://finbase-customer-support-assistant-troo.onrender.com
+
+GitHub Repository:
+https://github.com/gouravubale/finbase-customer-support-assistant
+
+Demonstration Video URL: Pending
+
+Deployment Status:
+Frontend and backend are deployed.
+End-to-end chatbot functionality is pending verification.
 
 ## Future Enhancements
 
