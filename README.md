@@ -221,6 +221,25 @@ indexing and starting the backend:
 Final retrieval metrics and answer accuracy
 results are pending verification.
 
+### Preliminary Evaluation Results
+
+| Metric | Result |
+|---|---|
+| Total evaluation questions | 24 |
+| Attempted questions | 15 |
+| Successful responses | 14 |
+| Failed responses | 1 |
+| API success rate | 93.33% |
+| Expected source matches | 12/14 |
+| Source matching rate | 85.71% |
+| Unattempted questions | 9 |
+
+Evaluation was performed against the deployed Render backend.
+
+Testing was interrupted by API availability or rate limits.
+These are preliminary results. Overall answer accuracy,
+retrieval precision and recall remain unverified.
+
 ## Technical Challenges and Solutions
 
 Windows Application Control blocked native
