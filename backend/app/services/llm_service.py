@@ -10,7 +10,7 @@ from app.services.retriever import retrieve_documents
 
 MODEL_NAME = os.getenv(
     "GEMINI_CHAT_MODEL",
-    "gemini-2.5-flash"
+    "gemini-3.5-flash-lite"
 )
 
 FALLBACK_ANSWER = (
