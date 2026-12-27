@@ -10,7 +10,7 @@ BASE_DIR = Path(__file__).resolve().parent
 QUESTIONS_FILE = BASE_DIR / "test_questions.json"
 RESULTS_FILE = BASE_DIR / "evaluation_results.json"
 
-API_URL = "http://127.0.0.1:8000/api/chat"
+API_URL = "https://finbase-customer-support-assistant-troo.onrender.com/api/chat"
 
 
 def run_evaluation():

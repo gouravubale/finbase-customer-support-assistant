@@ -1,0 +1,353 @@
+{
+    "summary": {
+        "total_questions": 24,
+        "attempted": 15,
+        "successful_requests": 14,
+        "failed_requests": 1,
+        "source_matches": 12,
+        "source_tests": 14,
+        "source_match_rate": 85.71
+    },
+    "results": [
+        {
+            "id": 1,
+            "question": "What fixed deposit options are available?",
+            "expected_source": "sample_1.pdf",
+            "answer": "Based on the provided documents, FinBase offers digital Fixed Deposits with the following details:\n\n* **Deposit Amount:** Minimum deposit of I1,000 up to I50,00,000 per booking [1].\n* **Tenures and Interest Rates:**\n  * **7 days to 180 days:** 5.50% p.a. for Regular Customers; 6.00% p.a. for Senior Citizens (60+ years). Compounding frequency is At Maturity [1].\n  * **181 days to 364 days:** 6.25% p.a. for Regular Customers; 6.75% p.a. for Senior Citizens. Compounding frequency is Quarterly Compounded [1].\n  * **1 year to less than 2 years (or 1-2 Yr):** 7.50% p.a. for Regular Customers; 8.00% p.a. for Senior Citizens. Compounding frequency is Quarterly Compounded [1]. (Note: The 1-2 year Fixed Deposit also notes instant break with nil penalty and DICGC insurance via a Partner Bank) [3, 4].\n  * **2 years to 3 years:** 7.25% p.a. for Regular Customers; 7.75% p.a. for Senior Citizens. Compounding frequency is Quarterly Compounded [1].\n  * **3 years to 5 years:** 7.00% p.a. for Regular Customers; 7.50% p.a. for Senior Citizens. Compounding frequency is Quarterly Compounded [1].\n\n* **Senior Citizen Advantage:** Depositors aged 60 years and above receive an additional interest rate of 0.50% p.a. across all deposit tenures [2].\n* **Premature Liquidation:** Customers can break or liquidate their Fixed Deposit at any time via the FinBase App [2]. A penalty of 1.00% is deducted from the contracted interest rate for the period the FD remained open, except for the 7-Day Minimum Holding Rule (if closed within 7 days of booking, zero interest is payable under RBI regulations) [2].",
+            "sources": [
+                {
+                    "citation_id": 1,
+                    "source": "sample_1.pdf",
+                    "page": 1,
+                    "category": "Wealth Management",
+                    "similarity": 0.7257
+                },
+                {
+                    "citation_id": 2,
+                    "source": "sample_1.pdf",
+                    "page": 2,
+                    "category": "Wealth Management",
+                    "similarity": 0.695
+                }
+            ],
+            "source_match": true,
+            "response_time": 4.5,
+            "status": "success"
+        },
+        {
+            "id": 2,
+            "question": "What are the fixed deposit interest rates?",
+            "expected_source": "sample_1.pdf",
+            "answer": "Based on the provided documents, the FinBase Fixed Deposit interest rates vary by tenure and customer category (Regular vs. Senior Citizen aged 60+ years) [1]:\n\n* **7 days to 180 days:** \n  * Regular Customer Rate: 5.50% p.a. (Compounding Frequency: At Maturity) [1]\n  * Senior Citizen Rate: 6.00% p.a. (Compounding Frequency: At Maturity) [1]\n\n* **181 days to 364 days:** \n  * Regular Customer Rate: 6.25% p.a. (Compounding Frequency: Quarterly Compounded) [1]\n  * Senior Citizen Rate: 6.75% p.a. (Compounding Frequency: Quarterly Compounded) [1]\n\n* **1 year to less than 2 years:** \n  * Regular Customer Rate: 7.50% p.a. (Compounding Frequency: Quarterly Compounded) [1]\n  * Senior Citizen Rate: 8.00% p.a. (Compounding Frequency: Quarterly Compounded) [1]\n\n* **2 years to 3 years:** \n  * Regular Customer Rate: 7.25% p.a. (Compounding Frequency: Quarterly Compounded) [1]\n  * Senior Citizen Rate: 7.75% p.a. (Compounding Frequency: Quarterly Compounded) [1]\n\n* **3 years to 5 years:** \n  * Regular Customer Rate: 7.00% p.a. (Compounding Frequency: Quarterly Compounded) [1]\n  * Senior Citizen Rate: 7.50% p.a. (Compounding Frequency: Quarterly Compounded) [1]\n\nSenior citizen depositors aged 60 years and above are entitled to an additional interest rate of **0.50% p.a.** across all deposit tenures [2].",
+            "sources": [
+                {
+                    "citation_id": 1,
+                    "source": "sample_1.pdf",
+                    "page": 1,
+                    "category": "Wealth Management",
+                    "similarity": 0.7342
+                },
+                {
+                    "citation_id": 2,
+                    "source": "sample_1.pdf",
+                    "page": 2,
+                    "category": "Wealth Management",
+                    "similarity": 0.6873
+                }
+            ],
+            "source_match": true,
+            "response_time": 2.95,
+            "status": "success"
+        },
+        {
+            "id": 3,
+            "question": "What are the premature withdrawal rules for fixed deposits?",
+            "expected_source": "sample_1.pdf",
+            "answer": "Based on the provided documents, the premature withdrawal rules for fixed deposits are as follows:\n\n* **Premature Withdrawal Permitted:** Customers may break or liquidate their Fixed Deposit at any time through the FinBase App [1].\n* **Premature Penalty:** A penalty of **1.00%** is deducted from the contracted (or applicable) interest rate for the period the deposit actually remained open / actually ran [1, 2].\n* **7-Day Minimum Holding Rule:** If a Fixed Deposit is closed prematurely within 7 days from the booking date, **zero interest** is payable under RBI regulations [1, 2].",
+            "sources": [
+                {
+                    "citation_id": 1,
+                    "source": "sample_1.pdf",
+                    "page": 2,
+                    "category": "Wealth Management",
+                    "similarity": 0.7366
+                }
+            ],
+            "source_match": true,
+            "response_time": 5.09,
+            "status": "success"
+        },
+        {
+            "id": 4,
+            "question": "What wealth management services are available?",
+            "expected_source": "sample_1.pdf",
+            "answer": "Based on the provided documents, the available wealth management services include:\n\n* **Direct Mutual Funds & SIP:** Access to over 1,500+ Direct Mutual Fund schemes with 0% distributor commission [2], including Large Cap Equity MFs and Overnight Liquid Funds [4]. Systematic Investment Plans (SIP) can be started with a minimum of I100 per month [2, 4].\n* **24K Digital Gold and Silver:** 24 Karat 99.9% pure digital gold backed by physical bullion stored in secure, insured vaults managed by MMTC-PAMP [3, 4]. Customers can purchase digital gold starting from I10 [3, 4], and digital balances can be redeemed into physical minted gold coins or bars starting at 1 gram for doorstep delivery [3].\n* **Fixed Deposits:** Fixed deposits (1-2 year term) with a minimum investment of I1,000 [4].",
+            "sources": [
+                {
+                    "citation_id": 2,
+                    "source": "sample_1.pdf",
+                    "page": 2,
+                    "category": "Wealth Management",
+                    "similarity": 0.6526
+                },
+                {
+                    "citation_id": 3,
+                    "source": "sample_1.pdf",
+                    "page": 2,
+                    "category": "Wealth Management",
+                    "similarity": 0.6493
+                },
+                {
+                    "citation_id": 4,
+                    "source": "sample_1.pdf",
+                    "page": 7,
+                    "category": "Wealth Management",
+                    "similarity": 0.6474
+                }
+            ],
+            "source_match": true,
+            "response_time": 3.83,
+            "status": "success"
+        },
+        {
+            "id": 5,
+            "question": "How does the UPI refund process work?",
+            "expected_source": "sample_2.pdf",
+            "answer": "Based on the provided documents, failed UPI debits are automatically credited back within T+2 business days in accordance with RBI and NPCI guidelines [1]. Additionally, eligible disputed merchant transactions receive provisional credit within 7 business days while bank arbitration proceeds [2, 3, 4].",
+            "sources": [
+                {
+                    "citation_id": 1,
+                    "source": "sample_2.pdf",
+                    "page": 9,
+                    "category": "Payments and UPI",
+                    "similarity": 0.7453
+                }
+            ],
+            "source_match": true,
+            "response_time": 2.72,
+            "status": "success"
+        },
+        {
+            "id": 6,
+            "question": "What happens when a UPI transaction fails?",
+            "expected_source": "sample_2.pdf",
+            "answer": "I could not find sufficient information in the FinBase documents to answer your question. Please contact FinBase customer support.",
+            "sources": [],
+            "source_match": false,
+            "response_time": 2.47,
+            "status": "success"
+        },
+        {
+            "id": 7,
+            "question": "What are the payment transaction limits?",
+            "expected_source": "sample_2.pdf",
+            "answer": "Based on the provided documents, the UPI payment transaction limits are as follows:\n\n* **Standard Maximum Limit Per Transaction:** I1,00,000, subject to merchant category guidelines [1].\n* **Standard Daily UPI Limit:** Up to I1,00,000 per calendar day across peer-to-peer (P2P) transfers (or a maximum of 20 outbound transactions per rolling 24-hour window) [2, 3].\n* **Cooling Period Restriction (New Bank Account Link or UPI PIN Reset):** Outward UPI payments are restricted to a maximum cumulative limit of I5,000 for the initial 24 hours. The full I1,00,000 daily limit automatically unlocks exactly 24 hours after PIN registration [3, 4].",
+            "sources": [
+                {
+                    "citation_id": 1,
+                    "source": "sample_2.pdf",
+                    "page": 13,
+                    "category": "Payments and UPI",
+                    "similarity": 0.6969
+                }
+            ],
+            "source_match": true,
+            "response_time": 2.39,
+            "status": "success"
+        },
+        {
+            "id": 8,
+            "question": "How can I report a payment dispute?",
+            "expected_source": "sample_2.pdf",
+            "answer": "I could not find sufficient information in the FinBase documents to answer your question. Please contact FinBase customer support.",
+            "sources": [],
+            "source_match": false,
+            "response_time": 4.57,
+            "status": "success"
+        },
+        {
+            "id": 9,
+            "question": "What are the credit card eligibility requirements?",
+            "expected_source": "sample_3.pdf",
+            "answer": "Based on the provided documents, the information regarding credit card eligibility requirements is insufficient. The documents only mention that FinBase issues credit cards on the Visa and RuPay payment networks and introduces the FinBase Neo Credit Card [4], but they do not provide the specific eligibility criteria for obtaining a credit card.",
+            "sources": [
+                {
+                    "citation_id": 4,
+                    "source": "sample_3.pdf",
+                    "page": 1,
+                    "category": "Credit Cards",
+                    "similarity": 0.6439
+                }
+            ],
+            "source_match": true,
+            "response_time": 7.36,
+            "status": "success"
+        },
+        {
+            "id": 10,
+            "question": "What charges apply to credit cards?",
+            "expected_source": "sample_3.pdf",
+            "answer": "Based on the provided documents, the charges that apply to FinBase credit cards depend on the specific card tier (FinBase Neo, FinBase Luxe, or FinBase Metal) and include the following:\n\n* **Annual Membership Fee:**\n  * **FinBase Neo:** ₹0 (Lifetime Free) [1]\n  * **FinBase Luxe:** ₹999 + GST (Waived at ₹1.2L spend) [1]\n  * **FinBase Metal:** ₹4,999 + GST (Waived at ₹5L spend) [1]\n\n* **Monthly Finance Charge (APR):** \n  * 3.49% per month (41.88% p.a.) for all card variants [1].\n\n* **Foreign Currency Markup Fee:**\n  * **FinBase Neo:** 3.50% + GST [1]\n  * **FinBase Luxe:** 1.50% + GST [1]\n  * **FinBase Metal:** 1.00% + GST [1]\n\n* **Cash Advance Transaction Fee:**\n  * 2.5% of the amount (Minimum ₹300) for all card variants [1].\n\n* **Late Payment Fee:**\n  * **Balance < ₹500:** ₹0 for all tiers [1].\n  * **Balance ₹501 – ₹5,000:** ₹400 + GST for all tiers [1].\n  * **Balance ₹5,001 – ₹10,000:** ₹750 + GST for all tiers [1].\n  * **Balance > ₹10,000:** ₹1,000 + GST for all tiers [3].\n\n* **Over-limit Fee:**\n  * 2.5% of the over-limit amount (Minimum ₹500) for all tiers [3].\n\n* **Card Replacement Fee:**\n  * **FinBase Neo:** ₹199 + GST [3]\n  * **FinBase Luxe:** ₹199 + GST [3]\n  * **FinBase Metal:** ₹999 + GST (Metal card replacement) [3]",
+            "sources": [
+                {
+                    "citation_id": 1,
+                    "source": "sample_3.pdf",
+                    "page": 9,
+                    "category": "Credit Cards",
+                    "similarity": 0.695
+                },
+                {
+                    "citation_id": 3,
+                    "source": "sample_3.pdf",
+                    "page": 9,
+                    "category": "Credit Cards",
+                    "similarity": 0.672
+                }
+            ],
+            "source_match": true,
+            "response_time": 3.7,
+            "status": "success"
+        },
+        {
+            "id": 11,
+            "question": "What happens if I miss a credit card payment?",
+            "expected_source": "sample_3.pdf",
+            "answer": "If you miss a credit card payment or pay only the Minimum Amount Due (MAD):\n\n* **Late Payment Fees:** Depending on your outstanding balance, late payment fees may apply (balances under I500 incur a I0 fee) [3]. For higher balances, the fees are:\n  * **I501 - I5,000:** I400 + GST [3]\n  * **I5,001 - I10,000:** I750 + GST [1, 3]\n  * **> I10,000:** I1,000 + GST [1]\n* **Finance Charges:** Unpaid statement balances will attract finance charges (interest) at a rate of 3.49% per month, which is an effective 41.88% per annum, calculated from the transaction date until full realization [4]. \n* **Loss of Grace Period:** The interest-free grace period (45 to 50 days) is only applicable if the Total Amount Due from the previous billing cycle is settled in full by the due date [2].",
+            "sources": [
+                {
+                    "citation_id": 1,
+                    "source": "sample_3.pdf",
+                    "page": 9,
+                    "category": "Credit Cards",
+                    "similarity": 0.6575
+                },
+                {
+                    "citation_id": 2,
+                    "source": "sample_3.pdf",
+                    "page": 2,
+                    "category": "Credit Cards",
+                    "similarity": 0.6443
+                },
+                {
+                    "citation_id": 3,
+                    "source": "sample_3.pdf",
+                    "page": 9,
+                    "category": "Credit Cards",
+                    "similarity": 0.6391
+                },
+                {
+                    "citation_id": 4,
+                    "source": "sample_3.pdf",
+                    "page": 2,
+                    "category": "Credit Cards",
+                    "similarity": 0.636
+                }
+            ],
+            "source_match": true,
+            "response_time": 3.07,
+            "status": "success"
+        },
+        {
+            "id": 12,
+            "question": "How can I open a savings account?",
+            "expected_source": "sample_4.pdf",
+            "answer": "You can open a FinBase Digital Savings Account through paperless digital onboarding using Aadhaar OTP and Video KYC in under 5 minutes [4].",
+            "sources": [
+                {
+                    "citation_id": 4,
+                    "source": "sample_4.pdf",
+                    "page": 1,
+                    "category": "Savings and Banking",
+                    "similarity": 0.6442
+                }
+            ],
+            "source_match": true,
+            "response_time": 7.26,
+            "status": "success"
+        },
+        {
+            "id": 13,
+            "question": "What is the minimum balance requirement?",
+            "expected_source": "sample_4.pdf",
+            "answer": "The account is a zero-balance account with no Minimum Average Balance (MAB) requirement and zero penalty for maintaining a zero balance [1], [2], [3], [4].",
+            "sources": [
+                {
+                    "citation_id": 1,
+                    "source": "sample_4.pdf",
+                    "page": 10,
+                    "category": "Savings and Banking",
+                    "similarity": 0.6839
+                },
+                {
+                    "citation_id": 2,
+                    "source": "sample_4.pdf",
+                    "page": 15,
+                    "category": "Savings and Banking",
+                    "similarity": 0.6831
+                },
+                {
+                    "citation_id": 3,
+                    "source": "sample_4.pdf",
+                    "page": 20,
+                    "category": "Savings and Banking",
+                    "similarity": 0.6827
+                },
+                {
+                    "citation_id": 4,
+                    "source": "sample_4.pdf",
+                    "page": 9,
+                    "category": "Savings and Banking",
+                    "similarity": 0.6813
+                }
+            ],
+            "source_match": true,
+            "response_time": 4.82,
+            "status": "success"
+        },
+        {
+            "id": 14,
+            "question": "What savings account services are available?",
+            "expected_source": "sample_4.pdf",
+            "answer": "Based on the provided documents, every savings account is integrated with the following features and services:\n\n* Automated sweep-in facilities (including auto-sweep facility threshold customization and liquid fund linkage) [1], [2], [3], [4]\n* Biometric security bindings [1], [2], [3], [4]\n* Daily interest ledger calculations [1], [2], [3], [4]\n* Nomination updates and succession claim documentation protocols [1], [2], [3], [4]\n* Foreign inward remittance reporting under FEMA regulations [1], [2], [3], [4]\n* Direct Benefit Transfer (DBT) and Aadhaar seeding procedures [1], [2], [3], [4]\n* Branchless doorstep banking requests for senior citizens and differently-abled customers [1], [2], [3], [4]",
+            "sources": [
+                {
+                    "citation_id": 1,
+                    "source": "sample_4.pdf",
+                    "page": 7,
+                    "category": "Savings and Banking",
+                    "similarity": 0.6919
+                },
+                {
+                    "citation_id": 2,
+                    "source": "sample_4.pdf",
+                    "page": 3,
+                    "category": "Savings and Banking",
+                    "similarity": 0.6884
+                },
+                {
+                    "citation_id": 3,
+                    "source": "sample_4.pdf",
+                    "page": 5,
+                    "category": "Savings and Banking",
+                    "similarity": 0.6882
+                },
+                {
+                    "citation_id": 4,
+                    "source": "sample_4.pdf",
+                    "page": 4,
+                    "category": "Savings and Banking",
+                    "similarity": 0.6881
+                }
+            ],
+            "source_match": true,
+            "response_time": 5.32,
+            "status": "success"
+        },
+        {
+            "id": 15,
+            "question": "What are the personal loan eligibility requirements?",
+            "status": "failed",
+            "error": "Client error '429 Too Many Requests' for url 'https://finbase-customer-support-assistant-troo.onrender.com/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+        }
+    ]
+}
